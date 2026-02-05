@@ -19,6 +19,10 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
+    "@braintrust/langchain-js": "^0.2.3",
+    "@langchain/core": "^1.1.19",
+    "@langchain/openai": "^1.2.4",
+    "braintrust": "^2.2.0",
     "dotenv": "^17.2.3"
   }
 }
