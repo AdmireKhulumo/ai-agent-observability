@@ -1,0 +1,12 @@
+{
+  "name": "ai-agent-observability",
+  "version": "1.0.0",
+  "description": "AI agent observability with Braintrust",
+  "license": "ISC",
+  "author": "AdmireKhulumo",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
